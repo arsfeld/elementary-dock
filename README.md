@@ -19,13 +19,13 @@
 >
 > - **Install on elementary OS 8** from the signed apt repo at
 >   [arsfeld.github.io/pantheon-extras](https://arsfeld.github.io/pantheon-extras), which replaces elementary's
->   `io.elementary.dock` with `io.elementary.dock-extras`:
+>   `io.elementary.dock` with `pantheon-dock`:
 >
 >   ```sh
 >   sudo curl -fsSLo /usr/share/keyrings/pantheon-extras.gpg https://arsfeld.github.io/pantheon-extras/pantheon-extras.gpg
 >   echo "deb [signed-by=/usr/share/keyrings/pantheon-extras.gpg] https://arsfeld.github.io/pantheon-extras noble main" \
 >     | sudo tee /etc/apt/sources.list.d/pantheon-extras.list
->   sudo apt update && sudo apt install io.elementary.dock-extras
+>   sudo apt update && sudo apt install pantheon-dock
 >   ```
 >
 >   Log out and back in to start it. `sudo apt install io.elementary.dock` goes back to

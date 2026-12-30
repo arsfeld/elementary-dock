@@ -1,4 +1,4 @@
-io.elementary.dock-extras (8.3.3) noble; urgency=medium
+pantheon-dock (8.3.3) noble; urgency=medium
 
   * Placeholder: CI writes the real entry (8.3.3+extras.git<date>.<sha>)
     before each build.

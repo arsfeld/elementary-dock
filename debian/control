@@ -1,4 +1,4 @@
-Source: io.elementary.dock-extras
+Source: pantheon-dock
 Section: x11
 Priority: optional
 Maintainer: Alexandre Rosenfeld <alex@rosenfeld.one>
@@ -18,12 +18,13 @@ Vcs-Git: https://github.com/arsfeld/elementary-dock.git -b extras
 Vcs-Browser: https://github.com/arsfeld/elementary-dock/tree/extras
 Rules-Requires-Root: no
 
-Package: io.elementary.dock-extras
+Package: pantheon-dock
 Architecture: any
 Depends: gala (>= 8.3.0), ${misc:Depends}, ${shlibs:Depends}
 Recommends: switcheroo-control
+Breaks: io.elementary.dock-extras (<< ${source:Version})
 Conflicts: io.elementary.dock
-Replaces: io.elementary.dock
+Replaces: io.elementary.dock, io.elementary.dock-extras (<< ${source:Version})
 Provides: io.elementary.dock
 Description: elementary's dock with folder stacks and zoom
  elementary's dock with three additions: macOS-style folder stacks
@@ -31,3 +32,11 @@ Description: elementary's dock with folder stacks and zoom
  under the pointer, and icons that stay sharp while zoomed or tilted.
  .
  It replaces io.elementary.dock, and satisfies what depends on it.
+
+Package: io.elementary.dock-extras
+Architecture: all
+Section: oldlibs
+Depends: pantheon-dock (>= ${source:Version}), ${misc:Depends}
+Description: transitional package for pantheon-dock
+ The package is now called pantheon-dock. This one only pulls it in, and can be
+ removed.
